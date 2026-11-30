@@ -1,6 +1,6 @@
 {
-  "android": { "latest": 8, "minimum": 1 },
+  "android": { "latest": 12, "minimum": 1 },
   "ios": { "latest": 0, "minimum": 0 },
-  "notes_ar": "تحسينات وإصلاحات تخلي اللعب أنعم.",
-  "notes_en": "Improvements and fixes for smoother play."
+  "notes_ar": "شكل جديد كليًا! أداتان جديدتان: هز السلة وبدّل التمرة، ومتجر جديد بالكامل، وترتيب اللاعبين اليومي والأسبوعي.",
+  "notes_en": "A whole new look! Two new tools: Shake basket and Swap date, a brand-new shop, and daily and weekly player rankings."
 }
